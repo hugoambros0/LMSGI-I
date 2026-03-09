@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><!--Falta el encoding UTF-8 --> 
+<documento>
+  <p>Mi Primer 
+    <!--Faltan comillas alrededor del 1-->
+    <destacar importancia="1">
+      documento XML
+    </destacar>
+  <!--p mal cerrada--></p>
+    
+  <p>
+  <!--Simbolo < por &lt;-->Comienza con la etiqueta &lt;documento&gt;
+  </p>
+  <p>
+    A continuacion colocamos un elemento sincontenido
+  </p>
+  <!--Falta cerrar imagen--><imagen fichero="imagen.gif"></imagen>
+</documento>

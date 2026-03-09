@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE curriculum [
+  <!ELEMENT curriculum (nom,llinatge, any_de_naixement, residencia, contacte, descripcio_general,competencias)>
+  <!ELEMENT nom (#PCDATA)>
+  <!ELEMENT llinatge (#PCDATA)>
+  <!ELEMENT any_de_naixement (#PCDATA)>
+  <!ELEMENT residencia (ciutat, pais)>
+  <!ELEMENT ciutat (#PCDATA)>
+  <!ELEMENT pais (#PCDATA)>
+  <!ELEMENT contacte (telefon, correu, linkedIn)>
+  <!ELEMENT telefon (#PCDATA)>
+  <!ELEMENT correu (#PCDATA)>
+  <!ELEMENT linkedIn (#PCDATA)>
+  <!ELEMENT descripcio_general (#PCDATA)>
+  <!ELEMENT competencias (competencia+)>
+  <!ELEMENT competencia EMPTY>
+  <!ATTLIST competencia nom CDATA #REQUIRED
+                     nivell CDATA #REQUIRED>
+  <!-- <!ATTLIST competencia nivell (baix, mitjà, alt) "alt"> -->
+
+
+]>
+<curriculum>
+  <nom>Pau</nom>
+  <llinatge>Moncada</llinatge>
+  <any_de_naixement>2005</any_de_naixement>
+  <residencia>
+    <ciutat>Maó</ciutat>
+    <pais>España</pais>
+  </residencia>
+  <contacte>
+    <telefon>677618067</telefon>
+    <correu>correoejemplo@gmail.com</correu>
+    <linkedIn>Pere Pons</linkedIn>
+  </contacte>
+  <descripcio_general>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Corporis eligendi facilis, provident repellendus voluptatum molestiae, natus aperiam alias non a perspiciatis. Magni quae, cumque neque officia inventore deleniti totam fugit soluta maiores perspiciatis labore dolore minus, nihil doloremque. Quos enim maxime fugiat impedit quae culpa incidunt temporibus autem vero recusandae.</descripcio_general>
+  <competencias>
+    <competencia nom="Treball en equip" nivell="alt"></competencia>
+    <competencia nom="Treball en equip" nivell="alt"></competencia>
+    <!-- <competencia></competencia>
+    <competencia></competencia>
+    <competencia></competencia> -->
+  </competencias>
+  <!-- <formacio>
+    <titulacio>
+      <nom>Enginyeria Informàtica</nom>
+      <centre>UAB</centre>
+      <any>2026</any>
+    </titulacio>
+    </formacio>
+    <formacio>
+    <titulacio>
+      <nom>Batxillerat científic</nom>
+      <centre>Ramis</centre>
+      <any>2025</any>
+    </titulacio>
+  </formacio>
+  <experiencia_professional>
+    <experienca>Cambrer</experienca>
+    <empresa>Alamo Company</empresa>
+    <any_inici>2023</any_inici>
+    <any_final></any_final>
+  </experiencia_professional> -->
+
+</curriculum>

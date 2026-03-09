@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archivo>
+  <compra>
+    <titulo_comprado></titulo_comprado>
+    <nombre_proveedor></nombre_proveedor>
+      <fecha_compra>
+      <dia></dia>
+      <mes></mes>
+      <any></any>
+    </fecha_compra>
+  </compra>
+  <compra>
+    <titulo_comprado></titulo_comprado>
+    <nombre_proveedor></nombre_proveedor>
+      <fecha_compra>
+      <dia></dia>
+      <mes></mes>
+      <any></any>
+    </fecha_compra>
+  </compra>
+  <compra>
+    <titulo_comprado></titulo_comprado>
+    <nombre_proveedor></nombre_proveedor>
+      <fecha_compra>
+      <dia></dia>
+      <mes></mes>
+      <any></any>
+    </fecha_compra>
+  </compra>
+</archivo>

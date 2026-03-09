@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<comanda>
+  <tractor>
+    <component nom="" tipusComp="">
+      <data_entrega>
+        <dia></dia>
+        <mes></mes>
+        <any></any>
+      </data_entrega>
+      <pes_component></pes_component>
+      <nombre_serie></nombre_serie>
+      <kmmaxims></kmmaxims>
+    </component>
+  </tractor>
+  <tractor>
+    <component nom="" tipusComp="">
+      <data_entrega>
+        <dia></dia>
+        <mes></mes>
+        <any></any>
+      </data_entrega>
+      <pes_component></pes_component>
+      <nombre_serie></nombre_serie>
+      <kmmaxims></kmmaxims>
+    </component>
+    <component nom="" tipusComp="">
+      <data_entrega>
+        <dia></dia>
+        <mes></mes>
+        <any></any>
+      </data_entrega>
+      <pes_component></pes_component>
+      <nombre_serie></nombre_serie>
+    </component>
+    <component nom="" tipusComp="">
+      <data_entrega>
+        <dia></dia>
+        <mes></mes>
+        <any></any>
+      </data_entrega>
+      <pes_component></pes_component>
+      <nombre_serie></nombre_serie>
+      <kmmaxims></kmmaxims>
+    </component>
+    <component nom="" tipusComp="">
+      <data_entrega>
+        <dia></dia>
+        <mes></mes>
+        <any></any>
+      </data_entrega>
+      <pes_component></pes_component>
+      <nombre_serie></nombre_serie>
+    </component>
+  </tractor>
+  <tractor>
+    <component nom="" tipusComp="">
+      <data_entrega>
+        <dia></dia>
+        <mes></mes>
+        <any></any>
+      </data_entrega>
+      <pes_component></pes_component>
+      <nombre_serie></nombre_serie>
+      <kmmaxims></kmmaxims>
+    </component>
+    <component nom="" tipusComp="">
+      <data_entrega>
+        <dia></dia>
+        <mes></mes>
+        <any></any>
+      </data_entrega>
+      <pes_component></pes_component>
+      <nombre_serie></nombre_serie>
+    </component>
+  </tractor>
+  <tractor>
+    <component nom="" tipusComp="">
+      <data_entrega>
+        <dia></dia>
+        <mes></mes>
+        <any></any>
+      </data_entrega>
+      <pes_component></pes_component>
+      <nombre_serie></nombre_serie>
+      <kmmaxims></kmmaxims>
+    </component>
+    <component nom="" tipusComp="">
+      <data_entrega>
+        <dia></dia>
+        <mes></mes>
+        <any></any>
+      </data_entrega>
+      <pes_component></pes_component>
+      <nombre_serie></nombre_serie>
+      <kmmaxims></kmmaxims>
+    </component>
+  </tractor>
+</comanda>

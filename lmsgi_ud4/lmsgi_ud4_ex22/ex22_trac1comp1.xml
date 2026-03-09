@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE comanda SYSTEM "tractor.dtd">
+<comanda>
+  <tractor>
+    <component nom="" esFragil="SI">
+      <data_entrega>
+        <dia></dia>
+        <mes></mes>
+        <any></any>
+      </data_entrega>
+      <pes_component></pes_component>
+      <nombre_serie></nombre_serie>
+      <kmmaxims></kmmaxims>
+    </component>
+  </tractor>
+</comanda>

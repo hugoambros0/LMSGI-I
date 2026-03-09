@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE llistat SYSTEM "multi.dtd">
+<llistat>
+  <futur preu="">
+    <producte_anterior lloc="Madrid"></producte_anterior>
+    <mercat pais_procedencia=""></mercat>
+  </futur>
+  <divisa preu="" estabilitat_passat="si">
+    <producte_anterior lloc="Madrid"></producte_anterior>
+    <nom></nom>
+    <tipus_de_canvi></tipus_de_canvi>
+  </divisa>
+  <bo preu="" estabilitat_passat="">
+    <producte_anterior lloc="Madrid"></producte_anterior>
+    <pais_de_procedencia></pais_de_procedencia>
+    <valor_desitjat></valor_desitjat>
+    <valor_minim></valor_minim>
+    <valor_maxim></valor_maxim>
+
+  </bo>
+  <lletra preu="">
+    <producte_anterior lloc="Madrid"></producte_anterior>
+    <pais_emisor nom="Espanya"></pais_emisor>
+  </lletra>
+</llistat>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<!DOCTYPE archivo [
+  <!ELEMENT archivo (venta | compra)+>
+  <!ELEMENT venta (titulo_vendido+, cantidad_libros_vendidos, lliurat?, import)>
+  <!ELEMENT titulo_vendido (#PCDATA)>
+  <!ELEMENT cantidad_libros_vendidos (#PCDATA)>
+  <!ELEMENT lliurat EMPTY>
+  <!ELEMENT import (#PCDATA)>
+  <!ATTLIST import moneda CDATA #REQUIRED>
+  <!ELEMENT compra (titulo_comprado+, nombre_proveedor, fecha_compra)>
+  <!ELEMENT titulo_comprado (#PCDATA)>
+  <!ELEMENT nombre_proveedor (#PCDATA)>
+  <!ELEMENT fecha_compra (dia, mes, any)>
+  <!ELEMENT dia (#PCDATA)>
+  <!ELEMENT mes (#PCDATA)>
+  <!ELEMENT any (#PCDATA)>
+
+]>
+<archivo>
+  <venta>
+    <titulo_vendido></titulo_vendido>
+    <titulo_vendido></titulo_vendido>
+    <titulo_vendido></titulo_vendido>
+    <cantidad_libros_vendidos></cantidad_libros_vendidos>
+    <lliurat></lliurat>
+    <import moneda="">Import</import>
+  </venta>
+  <compra>
+    <titulo_comprado></titulo_comprado>
+    <nombre_proveedor></nombre_proveedor>
+      <fecha_compra>
+      <dia></dia>
+      <mes></mes>
+      <any></any>
+    </fecha_compra>
+  </compra>
+</archivo>

@@ -1,0 +1,83 @@
+*{
+  margin: 0px;
+}
+
+
+/* Combinadors */
+/* 1. Descendents */
+section p /*p que estan dins la section*/{
+  color: blue;
+}
+
+/* 2. Fills directes */
+section > p {
+  color: green;
+}
+
+/* 3. Germans adjacents */
+h2 + p /*Paragrafs que estiguin a continuacio de una etiqueta h2*/{
+  font-weight: bold;
+}
+
+/* 4. Qualsevol germà */
+h2 ~ p {
+  text-decoration: underline;
+}
+
+:hover{
+
+}
+
+:checked{
+  
+}
+
+/* input[type="text"]:focus,
+input[type="email"]:focus, 
+textarea:focus{
+  background-color: blue;
+} */
+
+input[name="input"]:focus{
+  background-color:wheat;
+}
+
+a[target]{
+
+}
+::placeholder{
+
+}
+
+form label:first-child{
+  color: crimson;
+}
+form label:nth-child(2){
+  color: green;
+}
+/* block */
+form, section, h1{
+  /* background-color: green; */
+}
+/* inline */
+
+section:nth-of-type(2){
+  height: 300px;
+  background-color: darkgray;
+  display: none;
+  /* visibility: hidden; */
+}
+
+input{
+  /* background-color: yellow; */
+  display: block;
+}
+label{
+  /* background-color: aqua;
+    height: 300px;
+  width: 200px; */
+  display: block;
+}
+
+/* text-align: center; */
+/* outline: none; */

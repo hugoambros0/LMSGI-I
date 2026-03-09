@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<cds>
+  <cd>
+    <titulo>Still got the blues</titulo>
+    <artista>Gary Moore</artista>
+    <pais>UK</pais>
+    <Compania_discografica>Virgin records</Compania_discografica>
+    <precio>10.20</precio>
+    <any_publicacion>1990</any_publicacion>
+  </cd>
+  <cd>
+    <titulo>One night only</titulo>
+    <artista>Bee Gees</artista>
+    <pais>UK</pais>
+    <Compania_discografica>Polydor</Compania_discografica>
+    <precio>10.90</precio>
+    <any_publicacion>1998</any_publicacion>
+  </cd>
+  <cd>
+    <titulo>When a man loves a woman</titulo>
+    <artista>Percy Sledge</artista>
+    <pais>USA</pais>
+    <Compania_discografica>Atlantic</Compania_discografica>
+    <precio>8.70</precio>
+    <any_publicacion>1997</any_publicacion>
+  </cd>
+  <cd>
+    <titulo>Big Willie style</titulo>
+    <artista>Will Smith</artista>
+    <pais>USA</pais>
+    <Compania_discografica>Columbia</Compania_discografica>
+    <precio>9.90</precio>
+    <any_publicacion>1997</any_publicacion>
+  </cd>
+  <cd>
+    <titulo>La canción de Juan Perro</titulo>
+    <artista>Radio futura</artista>
+    <pais>España</pais>
+    <Compania_discografica>Sony Music-Ariola</Compania_discografica>
+    <precio>9.90</precio>
+    <any_publicacion>1987</any_publicacion>
+  </cd>
+  <cd>
+    <titulo>The dock of the bay</titulo>
+    <artista>Otis Redding</artista>
+    <pais>USA</pais>
+    <Compania_discografica>Atlantic</Compania_discografica>
+    <precio>7.90</precio>
+    <any_publicacion>1987</any_publicacion>
+  </cd>
+</cds>

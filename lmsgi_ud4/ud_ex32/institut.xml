@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE llistacursos [
+  <!ELEMENT llistacursos (professors, assignatures, cursos)>
+  <!ELEMENT professors (professor+)>
+  <!ELEMENT professor (nom, cognom, cognom2?)>
+  <!ATTLIST professor nrp ID #REQUIRED>
+  <!ELEMENT nom (#PCDATA)>
+  <!ELEMENT cognom (#PCDATA)>
+  <!ELEMENT cognom2 (#PCDATA)>
+  <!ELEMENT assignatures (assignatura+)>
+  <!ELEMENT assignatura (nom)>
+  <!ATTLIST assignatura codi ID #REQUIRED>
+  <!ATTLIST assignatura nrp_professor IDREF #REQUIRED>
+  <!ELEMENT cursos (curs+)>
+  <!ELEMENT curs (alumne+)>
+  <!ATTLIST curs any_academic CDATA #REQUIRED>
+  <!ELEMENT alumne (dni, nom, cognom, cognom2?)>
+  <!ATTLIST alumne assignatures_curs IDREFS #REQUIRED>
+  <!ELEMENT dni (#PCDATA)>
+]>
+
+<llistacursos>
+  <professors>
+    <professor nrp="p1">
+      <nom></nom>
+      <cognom></cognom>
+      <cognom2></cognom2>
+    </professor>
+    <professor nrp="p2">
+      <nom></nom>
+      <cognom></cognom>
+      <cognom2></cognom2>
+    </professor>
+    <professor nrp="p3">
+      <nom></nom>
+      <cognom></cognom>
+      <cognom2></cognom2>
+    </professor>
+  </professors>
+  <assignatures>
+    <assignatura codi="en" nrp_professor="p1">
+      <nom></nom>
+    </assignatura>
+    <assignatura codi="es" nrp_professor="p2">
+      <nom></nom>
+    </assignatura>
+    <assignatura codi="fr" nrp_professor="p3">
+      <nom></nom>
+    </assignatura>
+  </assignatures>
+  <cursos>
+    <curs any_academic="2025">
+      <alumne assignatures_curs="en es fr">
+        <dni></dni>
+        <nom></nom>
+        <cognom></cognom>
+        <cognom2></cognom2>
+      </alumne>
+    </curs>
+  </cursos>
+
+
+</llistacursos>

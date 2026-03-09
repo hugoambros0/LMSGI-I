@@ -1,0 +1,86 @@
+:root{
+  --black: #000;
+  --lightgray: lightgray;
+  --taronga-clar: #ff8800;
+  --taronga-obscur: #db7603;
+  
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.logo{
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 100px;
+}
+
+.menu{
+  width: 100%;
+
+}
+.menu ul{
+  display: inline-block;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.menu ul li{
+  display: inline;
+  padding: 10px;
+  }
+
+.menu div{
+  position: absolute;
+  display: inline-block;
+  right: 20px;
+}
+aside nav{
+  position: absolute;
+  z-index: 1000;
+  width: 20%;
+  height: 100%;
+}
+
+main section{
+  position: relative;
+  left: 20%;
+  width: 80%;
+}
+#products-filter{
+  position: sticky;
+  width: 100%;
+  top: 0;   
+}
+main section article{
+  display: inline-block;
+  background-color: aquamarine;
+  
+}
+main section article div{
+  width: 100%;
+}
+
+/* 
+  Position:
+   - static
+   - relative
+   - absolute
+   - fixed
+   - sticky
+   - initial
+   - inherit
+
+   Propietats relacionades:
+    - top, bottom, left, right
+    - z-index
+   */

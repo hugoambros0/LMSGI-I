@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+}
+
+body {
+    color: blue;
+    background-color: antiquewhite;
+    text-align:  center;
+}
+
+#container{
+  color: black;
+}
+
+.paragraf{
+  font-family:  Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1, h2, .paragraf {
+  font-size: 20px;
+}
+
+div p{
+  /* color: hsl(0, 100%, 50%); */
+  color: hsla(0, 100%, 50%, 0.5)
+}
+
+.paragraf span{
+  text-decoration: overline;
+  color: #d7263d;
+}
+
+button{
+  /* padding: 10px; */
+  background-color: #0197f6;
+  border-radius: 8px;
+  font-style: italic;
+}
+
+button:hover{
+    background-color: #0197f6;
+    opacity: 0.5;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/*ex 3 --> necesari display: inline, block, inline-block*/

@@ -1,0 +1,23 @@
+<!ELEMENT llistat (futur+, divisa+, bo+, lletra+)>
+<!ELEMENT futur (producte_anterior, mercat?)>
+<!ATTLIST futur preu CDATA #REQUIRED>
+<!ELEMENT producte_anterior EMPTY>
+<!ATTLIST producte_anterior lloc (Madrid|Nova_York|Frankfurt|Toquio) #REQUIRED>
+<!ELEMENT mercat EMPTY>
+<!ATTLIST mercat pais_procedencia CDATA #REQUIRED>
+<!ELEMENT divisa (producte_anterior, nom, tipus_de_canvi+)>
+<!ATTLIST divisa preu CDATA #REQUIRED
+                 estabilitat_passat CDATA #IMPLIED>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT tipus_de_canvi (#PCDATA)>
+<!ELEMENT bo (producte_anterior, pais_de_procedencia, valor_desitjat, valor_minim, valor_maxim)>
+<!ELEMENT pais_de_procedencia (#PCDATA)>
+<!ELEMENT valor_desitjat (#PCDATA)>
+<!ELEMENT valor_minim (#PCDATA)>
+<!ELEMENT valor_maxim (#PCDATA)>
+<!ATTLIST bo preu CDATA #REQUIRED
+             estabilitat_passat CDATA #IMPLIED>
+<!ELEMENT lletra (producte_anterior, pais_emisor)>
+<!ATTLIST lletra preu CDATA #REQUIRED>
+<!ELEMENT pais_emisor EMPTY>
+<!ATTLIST pais_emisor nom (Espanya|EUA|Alemanya|Japo) #REQUIRED>

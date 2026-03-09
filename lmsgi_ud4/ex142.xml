@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?> <!--Falta encoding UTF-8-->
+<libros>
+  <libro id="quijote">
+    <titulo>El Quijote</titulo>
+    <!--El valor del atributo entre comillas y no se puede repetir.--><!--La etiqueta autor no está cerrada--><autor nombre="cervantes"/>
+      <!--Hay un signo de menor que en medio del texto (Hay que eliminarlo)--><descripcion>Es el mejor libro de cervantes.
+    </descripcion>
+<!--Etiqueta que cierra libro está mal escrita--></libro>
+<!--Etiqueta que cierra libos está mal escrita--></libros>

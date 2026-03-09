@@ -1,0 +1,38 @@
+*{
+  color: #004466;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-color: #D2E4C4;
+  font-size: 16px;
+}
+h1{
+  color: #3c3c3c;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 32px; /*el h1 por defecto ya es 32px xd, pero igual lo ponemos */
+}
+h2{
+  color: #9A275A;
+  font-family: Verd ana, Geneva, Tahoma, sans-serif;
+  font-size: 24px;
+}
+h3{
+  color: #9A275A;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 20px;
+}
+
+li{
+  color: #D24B88;
+}
+span{
+  color: white;
+  background-color: black;
+}
+
+.black {
+    background-color: black;
+}
+
+.black-underline {
+    background-color: black;
+    text-decoration: underline;
+}

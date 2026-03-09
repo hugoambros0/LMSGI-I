@@ -1,0 +1,12 @@
+<!ELEMENT comanda (tractor+)>
+  <!ELEMENT tractor (component+)>
+  <!ELEMENT component (data_entrega, pes_component, nombre_serie, kmmaxims?)>
+  <!ATTLIST component nom CDATA #REQUIRED
+                      esFragil (SI | No) #REQUIRED>
+  <!ELEMENT data_entrega (dia?, mes, any)>
+  <!ELEMENT dia (#PCDATA)>
+  <!ELEMENT mes (#PCDATA)>
+  <!ELEMENT any (#PCDATA)>  
+  <!ELEMENT pes_component (#PCDATA)>
+  <!ELEMENT nombre_serie (#PCDATA)>
+  <!ELEMENT kmmaxims (#PCDATA)>

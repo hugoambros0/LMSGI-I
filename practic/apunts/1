@@ -1,0 +1,62 @@
+TIPS: 
+    1. ! --> Crear header
+    2. Live Server
+    3. File --> Preferences --> Settings --> Auto-save
+    4. File --> Preferences --> Settings --> Tab size --> Preferencia que quieras
+    5. Extension --> Path Intellisense --> Imatges
+    6. Extension --> HTML CSS Support --> Ayuda
+    7. Extension --> Auto Rename Tag
+    8. Extension --> Auto Close Tag
+    9. Extension --> CSS Peek
+    10. Extension --> Material Icon Theme
+    11. Extension --> Prettier - Code formatter
+    12. Alt+z --> Salt linia
+    13. Seleccionar --> alt + arrows
+
+UNITATS DE MESURA:
+    1. px --> clasic
+    2. em --> 
+    3. rem --> depen de la mida de lletra de l'usuari --> fa referencia a l'etiqueta <html>
+        Exemple:
+            CSS:
+                html{
+                    font-size:18px;
+                }
+                main{
+                    font-size: 1rem; /*18px*/
+                }
+                header div{
+                    font-size : 1.2rem;
+                }
+                header div button {
+                    font-size: 0.8em;
+                }
+            HTML:
+                <body>
+                    <header>
+                        <div>
+                            <button></button>
+                        </div>
+                    </header>
+                    <main>
+                        <div>
+
+                        </div>
+                    </main>
+                </body>
+    
+
+
+VIEWPORT:
+
+    mediaquery: 
+    @media (min-width: 700px){
+        nav{
+            display: block;
+        }
+
+        #btn-menu{
+            display: none;
+        }
+
+    }

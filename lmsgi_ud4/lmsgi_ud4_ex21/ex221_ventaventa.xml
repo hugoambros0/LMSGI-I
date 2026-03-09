@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archivo>
+  <venta>
+    <titulo_vendido></titulo_vendido>
+    <titulo_vendido></titulo_vendido>
+    <cantidad_libros_vendidos></cantidad_libros_vendidos>
+    <lliurat></lliurat>
+    <import moneda="">Import</import>
+  </venta>
+  <venta>
+    <titulo_vendido></titulo_vendido>
+    <cantidad_libros_vendidos></cantidad_libros_vendidos>
+    <lliurat></lliurat>
+    <import moneda="">Import</import>
+  </venta>
+</archivo>

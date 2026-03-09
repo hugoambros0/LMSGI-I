@@ -1,0 +1,36 @@
+.container{
+  background-color: black;
+  color: white;
+  font-size: 25px;
+  display: flex;
+  flex-direction: row;
+
+  justify-content:space-between;
+  align-items:baseline;
+  row-gap: 10px;
+  column-gap: 20px;
+
+  align-content: center;
+  height: 500px;
+  flex-wrap: wrap;
+}
+
+.container div{
+  background-color: rgb(189, 17, 17);
+  border: 1px solid black;
+  width: 400px;
+  /* flex-basis: 200px; */
+}
+
+.container div:first-child{
+  /* height: 50px; */
+  /* width: 200%; */
+  /* flex-basis: 200px; */
+  /* flex-shrink: 0; */
+}
+
+/* 
+  flex-grow
+  flex-shrink
+  flex-basis
+*/

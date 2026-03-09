@@ -1,0 +1,31 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+section{
+  margin: 10px;
+  background-color: brown;
+  height: 300px;
+  width: 300px;
+}
+
+.box1{
+  position: relative;
+  height: 100px;
+  width: 100px;
+  background-color: gray;
+  z-index: 1000;
+}
+
+.box2{
+  position: absolute;
+  background-color: aqua;
+  left: 40px;
+  top:  20px;
+  height: 100px;
+  width: 100px;
+}
+input:focus{
+  accent-color: #fff;
+}

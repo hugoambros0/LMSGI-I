@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?> <!--Xml mal escrito (es xml) y versión mal escrita, en vez de una coma es un punto-->
+<!--Faltan cerrar los tag "triangulo" y poner un root común para que no de error--> 
+<!--Hay que poner espacios entre los atributos-->
+<figuras>
+  <triangulo base="7" altura="5"/>
+  <triangulo base="2" altura="6"/>
+  <triangulo base="3" altura="3"/>
+</figuras>
